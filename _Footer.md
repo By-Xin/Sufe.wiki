@@ -1,3 +1,1 @@
-This is my customed footer.
-
-Pretty cool, right?
+So we beat on.
