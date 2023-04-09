@@ -8,7 +8,7 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 \[Books]: [Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/)
 
-\[Lecture Video]: [数字信号处理_张颢](https://www.bilibili.com/video/BV19P4y1L7Ku/?spm_id_from=333.337.search-card.all.click&vd_source=8a00dab0be94d29388f2286892ba8d50)
+\[Lecture Video]: [现代数字信号处理_张颢](https://www.bilibili.com/video/BV19P4y1L7Ku/?spm_id_from=333.337.search-card.all.click&vd_source=8a00dab0be94d29388f2286892ba8d50) (Machine Learning from Singal Processing Prospect)
 
 \[Books]: 机器学习实战：基于Scikit
 
