@@ -2,4 +2,4 @@ Hi there!!! こんにちわ〜
 
 Welcome to my git wiki!
 
-Find out more at: [STATDIY](https://github.com/By-Xin/Sufe/wiki/STATDIY)
+This is my stat learning collections! Find more at: [STATDIY](https://github.com/By-Xin/Sufe/wiki/STATDIY)
