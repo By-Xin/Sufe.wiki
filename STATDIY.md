@@ -12,7 +12,7 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 \[Books]: 机器学习实战：基于Scikit
 
-\[Website]: STAT508Applied Data Mining and Statistical Learning, PennSU
+\[Website]: [STAT508 Applied Data Mining and Statistical Learning](https://online.stat.psu.edu/stat508/), PennSU
 
 
 ## Data Science
