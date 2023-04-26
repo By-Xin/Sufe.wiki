@@ -14,6 +14,8 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 \[Website]: [STAT508 Applied Data Mining and Statistical Learning](https://online.stat.psu.edu/stat508/), PennSU
 
+\[Website]: [STAT505 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat505/), PennSU
+
 
 ## Data Science
 
