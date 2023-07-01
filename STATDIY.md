@@ -19,6 +19,8 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 ## Optimization
 \[Website]: [Convex Optimization: Fall 2019](https://www.stat.cmu.edu/~ryantibs/convexopt/), CMU
 
+\[Lecture Vedio]: [凸优化](https://www.bilibili.com/video/BV1Jt411p7jE/?p=2&share_source=copy_web&vd_source=9471c7cd3fca9ffedd9167aefed57c6d), 中科大
+
 ## Data Science
 
 \[Books]: python 数据科学项目实战
