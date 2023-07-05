@@ -16,6 +16,17 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 💻\[Website]: [STAT505 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat505/), PennSU
 
+## Mathematics
+
+📖\[Books]: Mathematical Analysis (V. A. Zorich)
+
+📖\[Books]: Principles of Mathematical Analysis (WALTER RUDIN)
+
+📖\[Books]: Numerical Analysis (Timothy Sauer)
+
+📖\[Books]: Real Analysis: Modern Techniques and Their Applications (Gerald B. Folland)
+
+
 ## Optimization
 💻\[Website]: [Convex Optimization: Fall 2019](https://www.stat.cmu.edu/~ryantibs/convexopt/), CMU
 
