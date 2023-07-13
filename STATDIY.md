@@ -42,11 +42,22 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 ## Computer Science
 
+### 算法
+
 📖\[Books]: 算法(红宝书第四版)
 
 📖\[Books]: 图解算法
 
-📖\[Books]: c primer plus
+### C & Cpp
+
+📖\[Books]: C Primer Plus
+
+### Linux
+
+📖\[Books]: 鸟哥的Linux私房菜
+
+📖\[Books]: Linux就该这么学
+
 
 ## Academic Writing
 
