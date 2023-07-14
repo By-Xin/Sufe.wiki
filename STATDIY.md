@@ -78,6 +78,11 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 📖\[Books]: Linux就该这么学
 
+### 计算机原理
+
+📖\[Books]: Yale N. Patt and Sanjay J. Patel, Introduction to Computing Systems: from bits and gates to C and beyond, 2nd Edition, McGraw-Hill, 2003.
+
+
 
 ## Academic Writing
 
