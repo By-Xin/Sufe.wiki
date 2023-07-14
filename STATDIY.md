@@ -2,19 +2,45 @@
 
 Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give your recommendations!
 
-## Statistical & Machine Learning
+## STAT & Data Science
+
+### Statistics
+
+💻\[Website]: [STAT505 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat505/), PennSU
+
+### Machine Learning & Data Mining
 
 🖊️\[Lecture Notes]: [Statistical Methods for Machine Learning](https://www.stat.cmu.edu/~larry/=sml/) (CMU)
 
 📖\[Books]: [Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/)
 
-📺\[Lecture Video]: [现代数字信号处理_张颢](https://www.bilibili.com/video/BV19P4y1L7Ku/?spm_id_from=333.337.search-card.all.click&vd_source=8a00dab0be94d29388f2286892ba8d50) (Machine Learning from Singal Processing Prospect)
+📺\[Videos]: [现代数字信号处理_张颢](https://www.bilibili.com/video/BV19P4y1L7Ku/?spm_id_from=333.337.search-card.all.click&vd_source=8a00dab0be94d29388f2286892ba8d50) (Machine Learning from Singal Processing Prospect)
 
 📖\[Books]: 机器学习实战：基于Scikit
 
 💻\[Website]: [STAT508 Applied Data Mining and Statistical Learning](https://online.stat.psu.edu/stat508/), PennSU
 
-💻\[Website]: [STAT505 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat505/), PennSU
+📖\[Books]: python 数据科学项目实战
+
+### Deep Learning
+
+📺\[Vedios]: [PyTorch 深度学习实践（刘二大人）](https://space.bilibili.com/21241234/channel/seriesdetail?sid=245319)
+
+📺\[Vedios]: [PyTorch深度学习快速入门教程（绝对通俗易懂！）【小土堆】](https://www.bilibili.com/video/BV1hE411t7RN/?spm_id_from=333.337.search-card.all.click&vd_source=8a00dab0be94d29388f2286892ba8d50)
+
+👩‍💻\[Uploaders]: [bilibili-霹雳吧啦Wz](https://space.bilibili.com/18161609?spm_id_from=333.337.0.0)
+
+👩‍💻\[Uploaders]: [bilibili-Bubbliiiing](https://space.bilibili.com/472467171?spm_id_from=333.337.0.0)
+
+👩‍💻\[Uploaders]: [DASOU讲AI](https://space.bilibili.com/414678948?spm_id_from=333.337.0.0)
+
+
+
+### Database
+
+📖\[Books]: SQL进阶教程
+
+📖\[Books]: Hive
 
 ## Mathematics
 
@@ -30,15 +56,9 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 ## Optimization
 💻\[Website]: [Convex Optimization: Fall 2019](https://www.stat.cmu.edu/~ryantibs/convexopt/), CMU
 
-📺\[Lecture Vedio]: [凸优化](https://www.bilibili.com/video/BV1Jt411p7jE/?p=2&share_source=copy_web&vd_source=9471c7cd3fca9ffedd9167aefed57c6d), 中科大
+📺\[Videos]: [凸优化](https://www.bilibili.com/video/BV1Jt411p7jE/?p=2&share_source=copy_web&vd_source=9471c7cd3fca9ffedd9167aefed57c6d), 中科大
 
-## Data Science
 
-📖\[Books]: python 数据科学项目实战
-
-📖\[Books]: SQL进阶教程
-
-📖\[Books]: Hive
 
 ## Computer Science
 
