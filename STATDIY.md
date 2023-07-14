@@ -8,6 +8,8 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 💻\[Website]: [STAT505 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat505/), PennSU
 
+📖\[Books]: Casual Inference - The Mixtape (Scott)
+
 ### Machine Learning & Data Mining
 
 🖊️\[Lecture Notes]: [Statistical Methods for Machine Learning](https://www.stat.cmu.edu/~larry/=sml/) (CMU)
@@ -34,6 +36,9 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 👩‍💻\[Uploaders]: [DASOU讲AI](https://space.bilibili.com/414678948?spm_id_from=333.337.0.0)
 
+#### NLP
+
+📖\[Books]: Natural Language Processing with Transformers - Building Language Applications with Hugging Face (Lewis Tunstall, et al.)
 
 
 ### Database
