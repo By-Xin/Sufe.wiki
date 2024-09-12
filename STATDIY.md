@@ -4,11 +4,21 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 ## STAT & Data Science
 
-### Statistics
+### Statistics & Probability
 
-💻\[Website]: [STAT505 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat505/), PennSU
+📖\[Books]: [Introduction to Probability, Statistics, and Random Processes](https://www.probabilitycourse.com). _(感觉是很全的一本工具书,偏Probability方向)_
+
+
+💻\[Website]: [STAT505 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat505/), PennSU _(PSU的ST系列网站做的很详细且友好,记得当时Q也是推荐这个阅读材料来着. 500+开始就是研究生的课程.)_
+
+💻\[Website]: [STAT414 Applied Multivariate Statistical Analysis](https://online.stat.psu.edu/stat414/), PennSU _(PSU的初等概率论)_
 
 📖\[Books]: Casual Inference - The Mixtape (Scott)
+
+📖\[Books]: MATHEMATICAL STATISTICS AND DATA ANALYSIS 3ED _(NUS MSc.STAT的教材.作为研究生的教材不推荐)_
+
+
+
 
 ### Machine Learning & Data Mining
 
