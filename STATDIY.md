@@ -17,9 +17,13 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 📖\[Books]: MATHEMATICAL STATISTICS AND DATA ANALYSIS 3ED _(NUS MSc.STAT的教材.作为研究生的教材不推荐)_
 
-📖\[Books]: Advanced Probability Theory, Bing-Yi JING (高等概率论的讲义，入门友好)
+📖\[Books]: [Advanced Probability Theory, Bing-Yi JING](https://github.com/By-Xin/Sufe/blob/main/Bookshelf/Advanced_Probability_Theory_%E9%AB%98%E7%AD%89%E6%A6%82%E7%8E%87%E8%AE%BA_Bi_Z_Library%20(2).pdf) (高等概率论荆老师的讲义，入门友好)
 
 📖\[Books]: Probability, Durrett
+
+📖\[Books]: 高等数理统计, 茆诗松 / 王静龙 / 濮晓龙. [(ref: 习题参考答案)](https://www.zhihu.com/tardis/zm/art/359870228?source_id=1005)
+
+
 
 
 
