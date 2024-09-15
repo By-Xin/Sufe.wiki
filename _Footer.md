@@ -1,1 +1,1 @@
-Email: xinby@163.sufe.edu.cn
+Email: xin.by@outlook.com
