@@ -17,6 +17,10 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 📖\[Books]: MATHEMATICAL STATISTICS AND DATA ANALYSIS 3ED _(NUS MSc.STAT的教材.作为研究生的教材不推荐)_
 
+📖\[Books]: Advanced Probability Theory, Bing-Yi JING (高等概率论的讲义，入门友好)
+
+📖\[Books]: Probability, Durrett
+
 
 
 
