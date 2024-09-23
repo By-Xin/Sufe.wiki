@@ -25,7 +25,7 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 📖\[Books]: 高等数理统计, 茆诗松 / 王静龙 / 濮晓龙. [(ref: 习题参考答案)](https://www.zhihu.com/tardis/zm/art/359870228?source_id=1005)
 
-
+📖\[Books]: A Probability Path, Sidney I. Resnick. _(需要有实变函数基础。这本书的好处就是，事无巨细，生怕你看不懂，所有推导和动机写的明明白白，且知识自洽。从集合论开始讲一路讲到大数定律)_
 
 
 
