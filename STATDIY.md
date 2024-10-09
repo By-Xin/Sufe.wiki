@@ -69,6 +69,8 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 ## Mathematics
 
+📺\[Vedios]:[Real Analysis, Spring 2010, Harvey Mudd College, Professor Francis Su.](https://analysisyawp.blogspot.com/)  _(据称是BabyRudin甚至是分析数学最好的一门讲解课程,在巨人的肩膀上高屋建瓴...)_
+
 📖\[Books]: Mathematical Analysis (V. A. Zorich)
 
 📖\[Books]: Principles of Mathematical Analysis (WALTER RUDIN)
