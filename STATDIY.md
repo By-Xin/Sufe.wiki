@@ -60,6 +60,13 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 📖\[Books]: Natural Language Processing with Transformers - Building Language Applications with Hugging Face (Lewis Tunstall, et al.)
 
+#### Reinforcement Learning
+
+💻\[Website]: [David Silver RL](https://www.davidsilver.uk/teaching/)
+
+💻\[Website]: [RL Playgroud](https://www.gymlibrary.dev/content/basic_usage/)
+
+📺\[Vedios]: [Deep Mind RL Lecture](https://www.youtube.com/watch?v=2pWv7GOvuf0)
 
 ### Database
 
