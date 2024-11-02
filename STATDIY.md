@@ -62,7 +62,7 @@ Join the [discussions](https://github.com/By-Xin/Sufe/discussions/6) to give you
 
 #### Reinforcement Learning
 
-💻\[Website]: [David Silver RL](https://www.davidsilver.uk/teaching/)
+💻\[Website]: [David Silver RL](https://www.davidsilver.uk/teaching/) _(这个prof的设计确实好,单从MDP这一节来看就是思路最清晰且不拖沓的)_
 
 💻\[Website]: [RL Playgroud](https://www.gymlibrary.dev/content/basic_usage/)
 
